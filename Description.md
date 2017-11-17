@@ -1,5 +1,3 @@
-# Description
-
 NCalc is a set of assemblies allowing expressions evaluation. The main class to use is **Expression**.
 This class has a method **Evaluate()** returning the actual value of its **String **representation.
 
@@ -16,7 +14,7 @@ Then the method **Evaluate()** is called to parse the string, and returns the ac
 
 To create expressions you can combine several [operators] and [values].
 
-# Case sensitivity
+## Case sensitivity
 
 By default, the evaluation process is case sensitive. This means every parameter and function evaluation will match using case. This behavior can be overriden using a specific evaluation option.
 
@@ -25,7 +23,7 @@ By default, the evaluation process is case sensitive. This means every parameter
  Debug.Assert(1M, e.Evaluate());
 ```
 
-# Handling errors
+## Handling errors
 
 When the expression has a syntax error, the evaluation will throw an **EvaluationException**.
 
@@ -50,7 +48,7 @@ Though, you can also detect syntax errors before the evaluation by using the **H
  }
 ```
 
-# Expression caching
+## Expression caching
 
 When **Evaluate()** is called on an expression, it is compiled once. If the same expression is reused the compilation is not executed again. Thus you can reuse **Expression** instances by changing the parameters, and you will gain in performance because only the trasversal of the expression tree will be done.
 
