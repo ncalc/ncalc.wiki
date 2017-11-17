@@ -14,7 +14,7 @@ For additional information on the technique we used to create this framework ple
 
 For documentation here is the table of content:
 * [[description|Description]] : overall concepts, usage and extensibility points
-* operators : available standard operators and structures
+* [[operators]] : available standard operators and structures
 * values : authorized values like types, functions, ...
 * functions : list of already implemented functions
 * parameters : on how to use parameters expressions
