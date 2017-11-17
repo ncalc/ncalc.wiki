@@ -12,7 +12,7 @@ Example:
 This example above first creates an instance of **Expression** using a valued constructor. This constructor takes a string as parameter.
 Then the method **Evaluate()** is called to parse the string, and returns the actual value represented by the string.
 
-To create expressions you can combine several [operators] and [values].
+To create expressions you can combine several [[operators]] and [[values]].
 
 ## Case sensitivity
 
