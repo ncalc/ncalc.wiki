@@ -20,4 +20,4 @@ Each library build can be traced back to the original git commit.
 * Nuget API token is required for publishing new package versions.
 * The token expires every year and should be regenerated upon expiration.
 * Please contact Nuget package owners for regenerating the package token.
-* To update the API key, go to [Settings → Action secrets and variables](https://github.com/ncalc/ncalc/settings/secrets/actions) and update the `NUGET_NCALC_SYNC_API_TOKEN` secret.
+* API key: [Settings → Action secrets and variables](https://github.com/ncalc/ncalc/settings/secrets/actions) → `NUGET_NCALC_SYNC_API_TOKEN` secret.
