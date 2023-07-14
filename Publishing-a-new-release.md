@@ -1,5 +1,7 @@
 The project uses [Nerdbank.GitVersioning](https://github.com/dotnet/Nerdbank.GitVersioning) tool to manage versions.  
-Each library build can be traced back to the original git commit.
+Each library build can be traced back to the original git commit. The installation is simple:
+
+>dotnet tool install --global nbgv
 
 ## Preparing and publishing a new release
 
