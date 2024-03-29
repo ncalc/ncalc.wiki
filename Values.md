@@ -72,7 +72,7 @@ You can escape special characters using \\, \', \n, \r, \t.
 A function is made of a name followed by braces, containing optionally any value as arguments.
 
 ```
-  Abs(1), doSomehting(1, 'dummy')
+  Abs(1), doSomething(1, 'dummy')
 ```
 Please read the [[functions]] page for details.
 
