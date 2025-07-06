@@ -5,7 +5,7 @@
 This GitHub Wiki is no longer actively maintained and exists only for legacy reference.
 For the most up-to-date documentation, please visit:
 <br>
-👉 https://ncalc.github.io/ncalc
+👉 <a href="https://ncalc.github.io/ncalc">https://ncalc.github.io/ncalc</a>
 
 
 [![Appveyor](https://img.shields.io/appveyor/ci/yallie/ncalc.svg)](https://ci.appveyor.com/project/yallie/ncalc)
