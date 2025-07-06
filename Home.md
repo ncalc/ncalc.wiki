@@ -1,6 +1,7 @@
 # NCalc
 
-⚠️ Legacy Notice ⚠️
+## ⚠️ Legacy Notice ⚠️
+<br>
 This GitHub Wiki is no longer actively maintained and exists only for legacy reference.
 For the most up-to-date documentation, please visit:
 <br>
